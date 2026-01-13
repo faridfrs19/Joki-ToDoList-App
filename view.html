@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="wrapper">
+      <section class="card">
+        <header class="header">
+          <div>
+            <h1>To-Do List</h1>
+            <p class="sub">Kelola tugas harian kamu dengan mudah.</p>
+          </div>
+
+          <div class="counts">
+            <div class="countBox">
+              <span class="label">Total</span>
+              <span id="totalCount" class="value">0</span>
+            </div>
+            <div class="countBox">
+              <span class="label">Selesai</span>
+              <span id="doneCount" class="value">0</span>
+            </div>
+          </div>
+        </header>
+
+        <form id="todoForm" class="form">
+          <label class="srOnly" for="taskInput">Nama tugas</label>
+
+          <div class="row">
+            <input
+              id="taskInput"
+              type="text"
+              placeholder="Tulis tugas..."
+              autocomplete="off"
+            />
+            <button id="addBtn" type="submit">Tambah</button>
+          </div>
+
+          <p id="errorMsg" class="error" aria-live="polite"></p>
+        </form>
+
+        <ul id="todoList" class="list" aria-label="Daftar tugas"></ul>
+
+        <p class="hint">Catatan: centang untuk selesai, klik hapus untuk menghapus.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
